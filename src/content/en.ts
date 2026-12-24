@@ -82,7 +82,7 @@ export const en: SiteContent = {
     stats: [
       { value: 200, plus: true, label: "People trained in 2026" },
       { value: 8, label: "Organisations trained in 2026" },
-      { value: 10, plus: true, label: "Years of experience since 2016" },
+      { value: 10, plus: true, label: "Years of experience" },
       { value: 2, label: "Published research papers" },
     ],
   },

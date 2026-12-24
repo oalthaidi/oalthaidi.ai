@@ -82,7 +82,7 @@ export const ar: SiteContent = {
     stats: [
       { value: 200, plus: true, label: "متدرب ومتدربة خلال ٢٠٢٦" },
       { value: 8, label: "مؤسسات درّبتها خلال ٢٠٢٦" },
-      { value: 10, plus: true, label: "سنوات خبرة منذ ٢٠١٦" },
+      { value: 10, plus: true, label: "سنوات خبرة" },
       { value: 2, label: "ورقتا بحث علمي منشورتان" },
     ],
   },
