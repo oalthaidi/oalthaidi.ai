@@ -63,7 +63,7 @@ export const en: SiteContent = {
   ],
   about: {
     eyebrow: "About",
-    title: "Engineering first, then AI applied inside the organisation",
+    title: "Generative AI and intelligent organisational transformation",
     paragraphs: [
       "I started as an engineer at Kuwait's Ministry of Electricity, Water and Renewable Energy, leading a section that maintained equipment rated up to 11 kV. That background shapes how I approach AI: like any engineered system, it needs clear inputs and an impact you can measure.",
       "Today I train employees, teachers and leadership teams in generative AI, and I am developing a digital transformation framework that moves organisations from individual use of AI tools to an integrated, intelligent institutional system.",
