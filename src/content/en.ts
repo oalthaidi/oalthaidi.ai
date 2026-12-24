@@ -14,7 +14,7 @@ export const en: SiteContent = {
   meta: {
     title: "Eng. Omar Al-Thaidi | AI Digital Transformation Consultant",
     description:
-      "Engineer and certified AI trainer based in Kuwait. Training programmes and AI transformation consulting for individuals and organisations.",
+      "Engineer and accredited AI trainer based in Kuwait. Training programmes and AI transformation consulting for individuals and organisations.",
     personName: "Eng. Omar Al-Thaidi",
     jobTitle: "AI Digital Transformation Consultant",
   },
@@ -41,7 +41,7 @@ export const en: SiteContent = {
       { em: "individual use" },
       " of AI tools to ",
       { em: "an intelligent way of working" },
-      " that measures its impact. Electrical engineer with a US master's degree and an accredited trainer in Kuwait.",
+      " that measures its impact. I am an electrical engineer with a US master's degree and an accredited trainer in Kuwait.",
     ],
     primaryCta: "Explore programmes",
     secondaryCta: "Check your readiness",
@@ -55,18 +55,18 @@ export const en: SiteContent = {
     "IBM AI Engineering",
     "Google · Generative AI Leader",
     "Microsoft Learn",
-    "PAAET Kuwait",
+    "Public Authority for Applied Education and Training (PAAET)",
     "Civil Service Commission",
     "Fatwa and Legislation Department",
-    "State Audit Bureau",
-    "Kuwait Zakat House",
+    "State Audit Bureau of Kuwait",
+    "Zakat House, Kuwait",
   ],
   about: {
     eyebrow: "About",
-    title: "Generative AI and intelligent organisational transformation",
+    title: "Generative AI and intelligent enterprise transformation",
     paragraphs: [
       "I started as an engineer at Kuwait's Ministry of Electricity, Water and Renewable Energy, leading a section that maintained equipment rated up to 11 kV. That background shapes how I approach AI: like any engineered system, it needs clear inputs and an impact you can measure.",
-      "Today I train employees, teachers and leadership teams in generative AI, and I am developing a digital transformation framework that moves organisations from individual use of AI tools to an integrated, intelligent institutional system.",
+      "Today I train employees, teachers and leaders in generative AI, and I am developing a digital transformation framework that takes organisations from individual use of AI tools to one integrated, intelligent system.",
     ],
     card: {
       name: "Eng. Omar Al-Thaidi",
@@ -102,7 +102,7 @@ export const en: SiteContent = {
         audience: "For employees",
         title: "The Distinguished Employee in the Age of AI",
         summary:
-          "Write reports, summarise meetings and analyse data in a fraction of the usual time, while keeping accuracy and confidential information safe.",
+          "Write reports, summarise meetings and analyse data in a fraction of the usual time, without compromising accuracy or confidentiality.",
         tags: ["Report writing", "Data analysis", "Information security"],
         // REVIEW
         topics: [
@@ -178,7 +178,7 @@ export const en: SiteContent = {
           "Faster, more precise assessment tools",
         ],
         format: "Public cohorts: one day online, with an attendance certificate from Global Training. Also available in person for schools.",
-        availability: "Available to schools on request",
+        availability: "Available to schools and organisations on request",
         image: { src: "/images/programs/successful-teacher.jpg", alt: "Eng. Omar Al-Thaidi with the title of The Successful Teacher in the Age of AI" },
         poster: {
           src: "/images/programs/successful-teacher-poster.jpg",
@@ -291,7 +291,7 @@ export const en: SiteContent = {
   solutions: {
     eyebrow: "Enterprise solutions",
     title: "From training to building systems",
-    intro: "Training opens the door inside an organisation and reveals what it actually needs. The next step is turning those needs into ready solutions.",
+    intro: "Training opens the door inside an organisation and reveals what it actually needs. The next step is turning those needs into working solutions.",
     phases: [
       {
         label: "Phase 1",
@@ -313,7 +313,7 @@ export const en: SiteContent = {
         state: "Vision",
         title: "Products and platforms",
         body: "Repeatable solutions across many organisations.",
-        items: ["An AI-powered corporate training platform", "Ready AI agents for the public sector", "Annual subscriptions for organisations"],
+        items: ["An AI-powered corporate training platform", "Ready-to-deploy AI agents for the public sector", "Annual subscriptions for organisations"],
       },
     ],
     note: "Phases 2 and 3 are an early outline; details will be set with partners.",
