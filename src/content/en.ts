@@ -35,13 +35,13 @@ export const en: SiteContent = {
   hero: {
     prefix: "Eng.",
     name: "Omar Al-Thaidi",
-    role: "AI Digital Transformation Consultant",
+    roles: ["AI Digital Transformation Consultant", "Generative AI Consultant"],
     lead: [
       "I help organisations and professionals move from ",
       { em: "individual use" },
       " of AI tools to ",
       { em: "an intelligent way of working" },
-      " that measures its impact. I am an electrical engineer with a US master's degree and an accredited trainer in Kuwait.",
+      " that measures its impact. I am an accredited trainer in Kuwait.",
     ],
     primaryCta: "Explore programmes",
     secondaryCta: "Check your readiness",

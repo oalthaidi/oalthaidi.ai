@@ -110,7 +110,8 @@ export interface SiteContent {
   hero: {
     prefix: string;
     name: string;
-    role: string;
+    /** Professional titles, one per line, all in the same size. */
+    roles: ReadonlyArray<string>;
     lead: Rich;
     primaryCta: string;
     secondaryCta: string;
