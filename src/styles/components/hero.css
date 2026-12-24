@@ -63,6 +63,9 @@
   font-size: clamp(19px, 2.3vw, 26px);
   color: #d7d7d4;
 }
+.hero__role-line {
+  display: block;
+}
 .hero__lead {
   color: var(--c-mute);
   font-size: 17px;

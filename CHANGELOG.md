@@ -5,6 +5,7 @@ All notable changes to this project. Format based on [Keep a Changelog](https://
 ## [Unreleased]
 
 ### Changed (content, December 2026)
+- Hero: second professional title «مستشار الذكاء الاصطناعي التوليدي» / "Generative AI Consultant" under the first, in the same size (`hero.role` is now the list `hero.roles`). Removed the electrical engineering degree from the introduction; it stays in the About section.
 - English copy review: idiomatic wording for the About section, official English names for Kuwaiti government bodies (as listed on e.gov.kw), "accredited" used consistently, and small meaning gaps against the Arabic closed.
 - About heading: «الذكاء الاصطناعي التوليدي والتحول المؤسسي الذكي» (was «هندسة أولاً، ثم ذكاء اصطناعي يُطبَّق داخل المؤسسة»).
 - About text: training in generative AI and a digital transformation framework towards an integrated, intelligent institutional system.

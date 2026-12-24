@@ -37,7 +37,11 @@ export function Hero({ locale, content }: HeroProps) {
             <span className="hero__prefix">{hero.prefix}</span> <DecodeText text={hero.name} />
           </h1>
           <p className="hero__role">
-            <DecodeText text={hero.role} delayFrames={8} />
+            {hero.roles.map((role, index) => (
+              <span className="hero__role-line" key={role}>
+                <DecodeText text={role} delayFrames={8 + index * 8} />
+              </span>
+            ))}
           </p>
           <p className="hero__lead">
             <Rich value={hero.lead} />
