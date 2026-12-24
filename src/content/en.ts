@@ -14,7 +14,7 @@ export const en: SiteContent = {
   meta: {
     title: "Eng. Omar Al-Thaidi | AI Digital Transformation Consultant",
     description:
-      "Engineer and certified AI trainer based in Kuwait. Training programmes and AI transformation consulting for individuals and organisations.",
+      "Engineer and accredited AI trainer based in Kuwait. Training programmes and AI transformation consulting for individuals and organisations.",
     personName: "Eng. Omar Al-Thaidi",
     jobTitle: "AI Digital Transformation Consultant",
   },
@@ -41,7 +41,7 @@ export const en: SiteContent = {
       { em: "individual use" },
       " of AI tools to ",
       { em: "an intelligent way of working" },
-      " that measures its impact. Electrical engineer with a US master's degree and an accredited trainer in Kuwait.",
+      " that measures its impact. I am an electrical engineer with a US master's degree and an accredited trainer in Kuwait.",
     ],
     primaryCta: "Explore programmes",
     secondaryCta: "Check your readiness",
@@ -50,23 +50,23 @@ export const en: SiteContent = {
     countdown: { in: "in", days: "d", hours: "h", minutes: "m", started: "Now running" },
     markCaption: "MARK / 01 — CONSTRUCTION",
   },
-  credentialsLabel: "Credentials and certifications",
+  credentialsLabel: "Credentials and organisations",
   credentials: [
-    "Arizona State University",
     "IBM AI Engineering",
     "Google · Generative AI Leader",
     "Microsoft Learn",
-    "PAAET Kuwait",
+    "Public Authority for Applied Education and Training (PAAET)",
     "Civil Service Commission",
-    "Informatics Academy",
-    "IEEE",
+    "Fatwa and Legislation Department",
+    "State Audit Bureau of Kuwait",
+    "Zakat House, Kuwait",
   ],
   about: {
     eyebrow: "About",
-    title: "Engineering first, then AI applied inside the organisation",
+    title: "Generative AI and intelligent enterprise transformation",
     paragraphs: [
       "I started as an engineer at Kuwait's Ministry of Electricity, Water and Renewable Energy, leading a section that maintained equipment rated up to 11 kV. That background shapes how I approach AI: like any engineered system, it needs clear inputs and an impact you can measure.",
-      "Today I train employees, teachers and leadership teams, and I am developing a framework for moving organisations from scattered individual use to an integrated institutional system.",
+      "Today I train employees, teachers and leaders in generative AI, and I am developing a digital transformation framework that takes organisations from individual use of AI tools to one integrated, intelligent system.",
     ],
     card: {
       name: "Eng. Omar Al-Thaidi",
@@ -80,9 +80,9 @@ export const en: SiteContent = {
       ],
     },
     stats: [
-      { value: 150, plus: true, label: "People trained in 2026" },
-      { value: 4, label: "Organisations trained in 2026" },
-      { value: 10, plus: true, label: "Years of engineering experience since 2016" },
+      { value: 200, plus: true, label: "People trained in 2026" },
+      { value: 8, label: "Organisations trained in 2026" },
+      { value: 10, plus: true, label: "Years of experience" },
       { value: 2, label: "Published research papers" },
     ],
   },
@@ -102,7 +102,7 @@ export const en: SiteContent = {
         audience: "For employees",
         title: "The Distinguished Employee in the Age of AI",
         summary:
-          "Write reports, summarise meetings and analyse data in a fraction of the usual time, while keeping accuracy and confidential information safe.",
+          "Write reports, summarise meetings and analyse data in a fraction of the usual time, without compromising accuracy or confidentiality.",
         tags: ["Report writing", "Data analysis", "Information security"],
         // REVIEW
         topics: [
@@ -178,7 +178,7 @@ export const en: SiteContent = {
           "Faster, more precise assessment tools",
         ],
         format: "Public cohorts: one day online, with an attendance certificate from Global Training. Also available in person for schools.",
-        availability: "Available to schools on request",
+        availability: "Available to schools and organisations on request",
         image: { src: "/images/programs/successful-teacher.jpg", alt: "Eng. Omar Al-Thaidi with the title of The Successful Teacher in the Age of AI" },
         poster: {
           src: "/images/programs/successful-teacher-poster.jpg",
@@ -291,7 +291,7 @@ export const en: SiteContent = {
   solutions: {
     eyebrow: "Enterprise solutions",
     title: "From training to building systems",
-    intro: "Training opens the door inside an organisation and reveals what it actually needs. The next step is turning those needs into ready solutions.",
+    intro: "Training opens the door inside an organisation and reveals what it actually needs. The next step is turning those needs into working solutions.",
     phases: [
       {
         label: "Phase 1",
@@ -299,7 +299,7 @@ export const en: SiteContent = {
         current: true,
         title: "Training and consulting",
         body: "Accredited programmes for individuals, government and private organisations.",
-        items: ["4 organisations and 150+ people trained in 2026", "Four training programmes", "Accredited by two government bodies"],
+        items: ["8 organisations and 200+ people trained in 2026", "Four training programmes", "Accredited by two government bodies"],
       },
       {
         label: "Phase 2",
@@ -313,7 +313,7 @@ export const en: SiteContent = {
         state: "Vision",
         title: "Products and platforms",
         body: "Repeatable solutions across many organisations.",
-        items: ["An AI-powered corporate training platform", "Ready AI agents for the public sector", "Annual subscriptions for organisations"],
+        items: ["An AI-powered corporate training platform", "Ready-to-deploy AI agents for the public sector", "Annual subscriptions for organisations"],
       },
     ],
     note: "Phases 2 and 3 are an early outline; details will be set with partners.",
@@ -358,7 +358,7 @@ export const en: SiteContent = {
     steps: [
       { target: "hero", title: "First impression", body: "The mark assembles from its construction lines and the name decodes like a cipher. Move the pointer over the background to see the neural field react." },
       { target: "credentials", title: "Credibility in a second", body: "The credentials strip answers “who is behind this name?” before the visitor scrolls." },
-      { target: "about", title: "Early traction", body: "4 organisations and 150+ people trained in 2026 alone, by an engineer who applies AI with a systems-and-measurement mindset." },
+      { target: "about", title: "Early traction", body: "8 organisations and 200+ people trained in 2026 alone, by an engineer who applies AI with a systems-and-measurement mindset." },
       { target: "programs", title: "The current product", body: "Four programmes for four audiences, each with its own details page. Upcoming dates link straight to registration." },
       { target: "readiness", title: "Lead generation", body: "The readiness check turns a visitor into a lead and points them to the right programme. Change the answers and watch the result." },
       { target: "research", title: "Research depth", body: "A timeline that fills as you scroll: research and memberships that build trust with government clients." },

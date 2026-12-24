@@ -4,6 +4,13 @@ All notable changes to this project. Format based on [Keep a Changelog](https://
 
 ## [Unreleased]
 
+### Changed (content, December 2026)
+- English copy review: idiomatic wording for the About section, official English names for Kuwaiti government bodies (as listed on e.gov.kw), "accredited" used consistently, and small meaning gaps against the Arabic closed.
+- About heading: «الذكاء الاصطناعي التوليدي والتحول المؤسسي الذكي» (was «هندسة أولاً، ثم ذكاء اصطناعي يُطبَّق داخل المؤسسة»).
+- About text: training in generative AI and a digital transformation framework towards an integrated, intelligent institutional system.
+- Stats: 200+ people trained (was 150+), 8 organisations (was 4); years-of-experience label shortened to "سنوات خبرة" / "Years of experience". Roadmap and investor tour updated to match.
+- Credentials strip: removed Arizona State University, Informatics Academy and IEEE; added Fatwa and Legislation Department, State Audit Bureau and Kuwait Zakat House (Civil Service Commission was already listed). Accessible label now "credentials and organisations".
+
 ### Changed (content)
 - Published research papers: 1 → 2.
 
